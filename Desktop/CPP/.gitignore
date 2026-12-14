@@ -1,0 +1,9 @@
+.DS_Store
+*.o
+*.out
+HelloWorld
+Variable
+functions
+input
+loops
+build/
