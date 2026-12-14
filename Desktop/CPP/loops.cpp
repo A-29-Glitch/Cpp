@@ -9,10 +9,19 @@ int main(){
     {
         cout << "Enter a positive Number";
         cin >> number;
-    }while (number < 0);
+    }while (number > 0);
 
-    while (number < 100){
+    int j = 1;
+    while (j < 10){
         cout << " Hello\n";
+        j ++;
+    }
+
+    // Range based for loops
+
+    int arr[] = {1,2,3,4,5};
+    for (int x: arr){
+        cout << x<< " ";
     }
     
     return 0;
